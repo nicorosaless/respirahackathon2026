@@ -235,7 +235,7 @@ src/maps/validation.py  escalera de evidencia y controles negativos
 
 ## Datos y licencias
 
-El repositorio no contiene datos de pacientes, pesos ni salidas. Los datos del
+El código está bajo licencia MIT ([LICENSE](LICENSE)). El repositorio no contiene datos de pacientes, pesos ni salidas. Los datos del
 reto se quedaron en MareNostrum durante la hackathon y no se descargaron.
 
 - TC públicas de [LIDC-IDRI](https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX),
